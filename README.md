@@ -22,3 +22,9 @@ Site statique (HTML/CSS/JS), mobile-first, déployable sur Vercel ou Netlify.
 
 ## Limites de la démo QR / RSVP
 Le RSVP ouvre l'application mail avec le message prérempli (aucun stockage centralisé). Le scanner QR compare les identifiants avec la liste locale `tickets.js`; il ne garantit pas la sécurité anti-duplication. Pour la billetterie réelle, utilisez un backend/registre centralisé, authentification de l'équipe et validation en temps réel.
+
+
+## Démo administration / billets nominaux
+- `admin.html` : ajoute des invités, attribue automatiquement une table fleurie et crée des codes QR nominatifs (stockage local navigateur).
+- `billets.html` : affiche la liste de démo et permet de scanner un QR à l'entrée; le contrôle des doublons est local au même navigateur.
+- L'administration locale ne synchronise pas les invités sur plusieurs appareils et ne fournit pas de protection serveur. Pour un vrai service de billetterie, déployez une base de données/API (par ex. Supabase) et un espace admin protégé; ce prototype n'est pas une solution anti-fraude de production.
